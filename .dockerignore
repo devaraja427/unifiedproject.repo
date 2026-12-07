@@ -1,0 +1,17 @@
+.git
+.github
+node_modules
+frontend/node_modules
+frontend/dist
+backend/__pycache__
+**/__pycache__
+.pytest_cache
+.venv
+venv
+.agent_tmp
+*.db
+*.sqlite3
+.env
+.env.*
+!.env.example
+chroma_data
