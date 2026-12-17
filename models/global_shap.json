@@ -1,0 +1,70 @@
+{
+  "sample_size": 1200,
+  "ranking": [
+    {
+      "feature": "NumOfProducts",
+      "mean_abs_shap": 1.00215,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "IsActiveMember",
+      "mean_abs_shap": 0.42554,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Age",
+      "mean_abs_shap": 0.38904,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "CreditScore",
+      "mean_abs_shap": 0.36852,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Balance",
+      "mean_abs_shap": 0.29267,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "Tenure",
+      "mean_abs_shap": 0.16399,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Geography_France",
+      "mean_abs_shap": 0.06714,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Geography_Germany",
+      "mean_abs_shap": 0.04896,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "HasCrCard",
+      "mean_abs_shap": 0.0407,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "EstimatedSalary",
+      "mean_abs_shap": 0.02223,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Gender_Female",
+      "mean_abs_shap": 0.01499,
+      "direction": "increases churn"
+    },
+    {
+      "feature": "Gender_Male",
+      "mean_abs_shap": 0.00694,
+      "direction": "decreases churn"
+    },
+    {
+      "feature": "Geography_Spain",
+      "mean_abs_shap": 0.0,
+      "direction": "decreases churn"
+    }
+  ]
+}
